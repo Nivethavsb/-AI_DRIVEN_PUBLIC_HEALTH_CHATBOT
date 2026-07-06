@@ -32,7 +32,7 @@ MYSQL_PORT=3307
 MYSQL_USER=root
 MYSQL_PASSWORD=your_mysql_password
 MYSQL_DATABASE=healthguide
-FRONTEND_ORIGIN=http://127.0.0.1:3001
+FRONTEND_ORIGIN=http://127.0.0.1:5173
 GEMINI_API_KEY=your_gemini_api_key_here
 GEMINI_MODEL=gemini-2.5-flash
 AUTH_SECRET_KEY=change-this-healthguide-secret
@@ -69,7 +69,7 @@ Open:
 http://127.0.0.1:8000/health
 ```
 
-The server runs on port `8000`, so the existing frontend can continue using `http://127.0.0.1:8000`.
+The server runs on port `8000`, so the frontend can call `http://127.0.0.1:8000`.
 
 ## Notes
 
